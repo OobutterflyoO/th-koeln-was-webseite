@@ -164,3 +164,4 @@ h1 { font-size: clamp(54px, 8vw, 108px); line-height: .92; margin-bottom: 28px; 
 
 .page-callout .callout.is-expired { background: var(--paper); border: 1px solid var(--line); }
 .callout.is-expired h2 { color: var(--muted); }
+.result-current .text-columns > div { display: flex; flex-direction: column; }.result-current .text-columns > div > p { flex-grow: 1; }
